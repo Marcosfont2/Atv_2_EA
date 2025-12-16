@@ -40,7 +40,7 @@ Utilize um compilador compatível com **C++11 ou superior**.
 
 ### Compilar:
 ```bash
-g++ -std=c++11 atividade_reforco_EAC.cpp -o atividade_reforco_EAC
+g++ -std=c++11 main.cpp -o atividade_reforco_EAC
 ```
 Execute com:
 ```bash
